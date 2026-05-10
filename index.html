@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GATE Prep | Daily Challenge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        
+        <!-- Landing Page -->
+        <section id="landing-page" class="view active">
+            <header>
+                <div class="logo">GATE<span>PREP</span></div>
+                <div class="user-stats">Best Score: <span id="high-score">0</span>%</div>
+            </header>
+            
+            <main class="hero">
+                <div class="glass-card main-card">
+                    <span class="badge">Daily Challenge</span>
+                    <h1>Crack GATE with Precision</h1>
+                    <p>Test your knowledge with today's curated questions. Real-time feedback, detailed explanations, and instant performance tracking.</p>
+                    
+                    <div class="test-details">
+                        <div class="detail"><span class="icon">📝</span> 30 Questions</div>
+                        <div class="detail"><span class="icon">⏱️</span> 50 Minutes</div>
+                        <div class="detail"><span class="icon">🧠</span> Hard Difficulty</div>
+                    </div>
+                    
+                    <button id="start-btn" class="btn-primary">Start Test Now</button>
+                </div>
+            </main>
+        </section>
+
+        <!-- Quiz Section -->
+        <section id="quiz-page" class="view">
+            <header class="quiz-header">
+                <div class="timer" id="timer">50:00</div>
+                <div class="progress-container">
+                    <div class="progress-bar" id="progress-bar"></div>
+                </div>
+                <div class="question-tracker">Q <span id="current-q-num">1</span>/30</div>
+            </header>
+
+            <main class="quiz-body">
+                <div class="glass-card quiz-card">
+                    <h2 id="question-text">Loading question...</h2>
+                    <div id="options-container" class="options-grid">
+                        <!-- Options injected via JS -->
+                    </div>
+                    
+                    <div id="explanation-container" class="explanation hidden">
+                        <h4>💡 Explanation</h4>
+                        <p id="explanation-text"></p>
+                    </div>
+                </div>
+            </main>
+
+            <footer class="quiz-footer">
+                <button id="prev-btn" class="btn-secondary hidden">Previous</button>
+                <button id="next-btn" class="btn-primary hidden">Next</button>
+                <button id="submit-btn" class="btn-danger hidden">Submit Test</button>
+            </footer>
+        </section>
+
+        <!-- Result Section -->
+        <section id="result-page" class="view">
+            <div class="glass-card result-card">
+                <h1 id="result-message">Test Completed!</h1>
+                <div class="score-circle">
+                    <h2 id="score-percentage">0%</h2>
+                    <p>Total Score</p>
+                </div>
+                
+                <div class="stats-grid">
+                    <div class="stat-box correct">
+                        <h3>Correct Answers</h3>
+                        <p id="total-correct" style="font-size: 2rem; font-weight: bold;">0</p>
+                    </div>
+                    <div class="stat-box wrong">
+                        <h3>Wrong/Skipped</h3>
+                        <p id="total-wrong" style="font-size: 2rem; font-weight: bold;">0</p>
+                    </div>
+                </div>
+
+                <div class="detailed-analysis">
+                    <h3>Question Analysis</h3>
+                    <p><strong>Correct Qs:</strong> <span id="correct-q-numbers">None</span></p>
+                    <p><strong>Wrong Qs:</strong> <span id="wrong-q-numbers">None</span></p>
+                </div>
+
+                <button id="restart-btn" class="btn-primary mt-2">Back to Home</button>
+            </div>
+        </section>
+        
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
